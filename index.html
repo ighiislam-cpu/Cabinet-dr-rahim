@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cabinet Médical Dr. RAHIM - Rhumatologie</title>
+  <style>
+    :root {
+      --beige: #f5e8d3;
+      --beige-dark: #e8d4b8;
+      --white: #ffffff;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: var(--beige);
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)), url('https://via.placeholder.com/1920x600') center/cover;
+      color: white;
+      text-align: center;
+      padding: 120px 20px 80px;
+    }
+    .logo {
+      font-size: 3rem;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 14px 32px;
+      margin: 10px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1.1rem;
+    }
+    .btn-call {
+      background: #4CAF50;
+      color: white;
+    }
+    .btn-rdv {
+      background: #2196F3;
+      color: white;
+    }
+
+    section {
+      padding: 80px 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 2.3rem;
+      color: #3d2b1f;
+    }
+
+    .presentation {
+      background: white;
+      border-radius: 15px;
+      padding: 40px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      display: flex;
+      align-items: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+    .photo-doctor {
+      width: 280px;
+      border-radius: 15px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    }
+
+    .horaires {
+      background: #fff;
+      border-radius: 15px;
+      padding: 30px;
+      text-align: center;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    }
+
+    .services {
+      background: white;
+      border-radius: 15px;
+    }
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+    .service-card {
+      background: #f9f1e3;
+      padding: 25px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    }
+
+    .map {
+      width: 100%;
+      height: 450px;
+      border-radius: 15px;
+      border: none;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .reviews {
+      background: white;
+    }
+    .review {
+      background: #f9f1e3;
+      padding: 25px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+    }
+
+    footer {
+      background: #3d2b1f;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <header>
+    <div class="logo">Cabinet Médical</div>
+    <h1>Dr. RAHIM</h1>
+    <p style="font-size:1.4rem; margin:15px 0;">Spécialiste en Rhumatologie</p>
+    <a href="tel:0772299425" class="btn btn-call">📞 Appeler maintenant</a>
+    <a href="#rdv" class="btn btn-rdv">Prendre RDV</a>
+  </header>
+
+  <!-- Présentation -->
+  <section class="presentation">
+    <img src="https://via.placeholder.com/280" alt="Dr Rahim" class="photo-doctor">
+    <div>
+      <h2>Bienvenue au Cabinet Médical Dr. RAHIM</h2>
+      <p><strong>Spécialiste en Rhumatologie</strong></p>
+      <p>Le Dr Rahim reçoit les patients dans son cabinet médical à Aïn Bénian pour la prise en charge des maladies des os et des articulations.</p>
+    </div>
+  </section>
+
+  <!-- Horaires -->
+  <section class="horaires">
+    <h2>Horaires d'ouverture</h2>
+    <p><strong>Ouvert tous les jours sauf le lundi et le vendredi</strong></p>
+    <p style="font-size:1.5rem; margin:15px 0; color:#2e7d32;">
+      <strong>9h00 - 17h00</strong>
+    </p>
+    <p><em>Fermé le lundi et le vendredi</em></p>
+  </section>
+
+  <!-- Emplacement -->
+  <section style="background:#fff;">
+    <h2>Emplacement du Cabinet</h2>
+    <p style="text-align:center; margin-bottom:20px; font-size:1.2rem;">
+      <strong>Villa 57, Lotissement C<br>RW24+JF, Aïn Bénian, Alger</strong>
+    </p>
+    <iframe 
+      class="map"
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3194.8!2d2.9325!3d36.782!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12b2d0c0c0c0c0c0%3A0x0!2sRW24%2BJF%20A%C3%AFn%20B%C3%A9nian!5e0!3m2!1sfr!2sdz!4v1717000000000" 
+      allowfullscreen="" loading="lazy">
+    </iframe>
+  </section>
+
+  <!-- Services Médicaux -->
+  <section class="services">
+    <h2>Services Médicaux</h2>
+    <div class="service-grid">
+      <div class="service-card"><h3>Échographie Ostéo-Articulaire</h3></div>
+      <div class="service-card"><h3>Ponctions & Infiltrations Échoguidées</h3></div>
+      <div class="service-card"><h3>Viscosupplémentation à l'Acide Hyaluronique</h3></div>
+      <div class="service-card"><h3>Hijama (Thérapie des Ventouses)</h3></div>
+      <div class="service-card"><h3>K-Taping</h3></div>
+      <div class="service-card"><h3>Prise en charge des Maladies des Os et Articulations</h3></div>
+    </div>
+  </section>
+
+  <!-- RDV -->
+  <section id="rdv" style="background:#f5e8d3; text-align:center;">
+    <h2>Prendre Rendez-vous</h2>
+    <p style="font-size:1.3rem; margin:20px 0;">📍 Villa 57, Lotissement C, Aïn Bénian</p>
+    <p style="font-size:1.5rem;">📞 <a href="tel:0772299425" style="color:#2e7d32; text-decoration:none;">0772 29 94 25</a></p>
+    <a href="tel:0772299425" class="btn btn-call" style="font-size:1.4rem; padding:18px 40px;">📞 Appeler pour RDV</a>
+  </section>
+
+  <!-- Avis -->
+  <section class="reviews">
+    <h2>Avis des patients</h2>
+    <div class="review">
+      <p><strong>⭐⭐⭐⭐⭐</strong></p>
+      <p>"Le Dr Rahim est très professionnelle et à l'écoute. J'ai enfin trouvé un traitement qui soulage vraiment mes douleurs."</p>
+      <small>— Fatima Z., Alger</small>
+    </div>
+    <div class="review">
+      <p><strong>⭐⭐⭐⭐⭐</strong></p>
+      <p>"Accueil chaleureux et explication claire de mon problème. Je recommande vivement !"</p>
+      <small>— Mohamed B., Ain Bénian</small>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong>Cabinet Médical Dr. RAHIM</strong></p>
+    <p>Villa 57, Lotissement C, RW24+JF, Aïn Bénian, Alger</p>
+    <p>📞 0772 29 94 25</p>
+    <p>&copy; 2026 - Tous droits réservés</p>
+  </footer>
+
+</body>
+</html>
